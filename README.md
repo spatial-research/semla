@@ -17,6 +17,7 @@ For a more scientific description of the package, check out our associated publi
 <br>
 
 > [!NOTE]\
+> We are currently working on an updated version of `semla`.
 > From version `1.4.0` onwards, `semla` has a strict dependency on [Seurat v5](https://satijalab.org/seurat/). Please open an issue if you run into any problems.
 
 <br>
